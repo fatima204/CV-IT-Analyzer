@@ -1,0 +1,27 @@
+{
+  "model": "TF-IDF + LinearSVC",
+  "seed": 42,
+  "params": {
+    "ngram_range": [
+      1,
+      2
+    ],
+    "min_df": 2,
+    "max_df": 0.95,
+    "sublinear_tf": true,
+    "C": 1.0,
+    "class_weight": "balanced"
+  },
+  "val": {
+    "accuracy": 0.8813,
+    "macro_f1": 0.877,
+    "top3_accuracy": 0.9786,
+    "mrr": 0.9314
+  },
+  "test": {
+    "accuracy": 0.8988,
+    "macro_f1": 0.8887,
+    "top3_accuracy": 0.9708,
+    "mrr": 0.9381
+  }
+}

@@ -1,0 +1,11 @@
+# Saved model artifacts
+models/*.joblib
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# JetBrains IDE
+.idea/
